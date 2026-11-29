@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mo-Legend — Software & AI Projects
 
-## Getting Started
+Building useful software, AI-powered tools, and digital experiences.
 
-First, run the development server:
+I’m **Mo-Legend**, an independent developer interested in application development, artificial intelligence, automation, and practical problem-solving. This repository is the public index for selected projects and experiments.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Featured projects
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### [Chatty AI](https://github.com/mofeoluwa155/Chatty-AI)
+An AI assistant application built with Node.js and Express, with conversational AI, web and image search, document analysis, voice input, and Firebase-based accounts.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**Technologies:** Node.js, Express, Groq, Firebase, JavaScript.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### [StudySprint](https://github.com/mofeoluwa155/school-ai-dashboard)
+A lightweight study planner with revision tasks, subject categories, focus timers, quick notes, and light/dark themes.
 
-## Learn More
+**Technologies:** HTML, CSS, JavaScript, browser local storage.
 
-To learn more about Next.js, take a look at the following resources:
+### [Software Portfolio](https://github.com/mofeoluwa155/software-portfolio)
+The web portfolio project associated with this showcase.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Technologies:** Next.js.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### [Advanced Family Life Simulator](https://github.com/mofeoluwa155/Advanced-Family-Life-Simulator)
+A public software experiment. Project documentation and feature details will be added as the repository is developed.
 
-## Deploy on Vercel
+## More work
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Some projects are still being developed in private repositories. Their source code and implementation details are intentionally not published here. Public project links will be added when those projects are ready to share.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Development interests
+
+- AI-assisted applications and conversational interfaces
+- Full-stack web development
+- Student-focused software and productivity tools
+- Automation and practical digital services
+- Secure application design
+
+## Contact
+
+For project discussions, use GitHub Discussions or open an issue in the relevant public repository. Please do not include passwords, private keys, or other sensitive information in issues.
+
+---
+
+*Built and maintained by Mo-Legend.*
