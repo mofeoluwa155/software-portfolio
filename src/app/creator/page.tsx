@@ -6,23 +6,23 @@ const baseUrl = "https://software-portfolio-five-pi.vercel.app";
 
 export const metadata: Metadata = {
   title:
-    "Akintayo Mofeoluwa Richard | Software Developer, Graphic Designer & Web Designer",
+    "Akintayo (Mo-Legend) | Software Developer, Graphic Designer & Web Designer",
   description:
-    "Explore the portfolio of Akintayo Mofeoluwa Richard, a student software developer, graphic designer and web designer building digital experiences, educational technology and AI projects.",
+    "Explore the portfolio of Akintayo (Mo-Legend), a student software developer, graphic designer and web designer building digital experiences, educational technology and AI projects.",
   alternates: {
     canonical: `${baseUrl}/creator`,
   },
   openGraph: {
     title:
-      "Akintayo Mofeoluwa Richard | Software Developer, Graphic Designer & Web Designer",
+      "Akintayo (Mo-Legend) | Software Developer, Graphic Designer & Web Designer",
     description:
-      "Software development, graphic design, web design and educational technology projects by Akintayo Mofeoluwa Richard.",
+      "Software development, graphic design, web design and educational technology projects by Akintayo (Mo-Legend).",
     url: `${baseUrl}/creator`,
     type: "profile",
     images: [
       {
         url: `${baseUrl}/profile.png`,
-        alt: "Akintayo Mofeoluwa Richard profile picture",
+        alt: "Akintayo (Mo-Legend) profile picture",
       },
     ],
   },
@@ -105,7 +105,7 @@ export default function CreatorPage() {
           </p>
 
           <h1 className="max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
-            Akintayo Mofeoluwa Richard
+            Akintayo (Mo-Legend)
           </h1>
 
           <p className="mt-7 max-w-3xl text-xl leading-8 text-gray-300">
@@ -141,7 +141,7 @@ export default function CreatorPage() {
           <div className="rounded-3xl border border-cyan-300/20 bg-white/[0.03] p-3 shadow-2xl shadow-cyan-950/20">
             <Image
               src="/profile.png"
-              alt="Profile picture of Akintayo Mofeoluwa Richard"
+              alt="Profile picture of Akintayo (Mo-Legend)"
               width={600}
               height={700}
               priority
@@ -319,7 +319,7 @@ export default function CreatorPage() {
 
       <footer className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-6 py-8 text-sm text-gray-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Akintayo Mofeoluwa Richard · MO-LEGEND</p>
+          <p>© 2026 Akintayo (Mo-Legend) · MO-LEGEND</p>
           <div className="flex flex-wrap gap-5">
             <a
               href="https://github.com/mofeoluwa155"
