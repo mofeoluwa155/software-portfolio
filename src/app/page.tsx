@@ -90,7 +90,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-8 max-w-2xl text-lg leading-8 text-gray-400">
-            I am Akintayo Mofeoluwa Richard, a student developer interested
+            I am Akintayo, known as Mo-Legend, a student developer interested
             in software engineering and AI. I build projects to explore
             how technology can solve practical problems, starting with
             education.
@@ -356,7 +356,7 @@ export default function Home() {
             <div className="overflow-hidden rounded-3xl border border-white/10 bg-[#11151d] p-3">
               <Image
                 src="/profile.png"
-                alt="Portrait of Akintayo Mofeoluwa Richard"
+                alt="Portrait of Akintayo (Mo-Legend)"
                 width={600}
                 height={750}
                 className="aspect-[4/5] w-full rounded-2xl object-cover"
@@ -369,7 +369,7 @@ export default function Home() {
               About the developer
             </p>
             <h2 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">
-              Akintayo Mofeoluwa Richard.
+              Akintayo (Mo-Legend).
             </h2>
             <p className="mt-4 text-lg text-cyan-300">
               Student developer · Creator of Modi and Modupath
