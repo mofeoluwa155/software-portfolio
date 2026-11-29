@@ -1,45 +1,58 @@
-# Mo-Legend — Software & AI Projects
+# Akintayo · Mo-Legend — Software & AI Portfolio
 
-Building useful software, AI-powered tools, and digital experiences.
+A Next.js portfolio showcasing selected software projects, learning experiments, and development interests.
 
-I’m **Mo-Legend**, an independent developer interested in application development, artificial intelligence, automation, and practical problem-solving. This repository is the public index for selected projects and experiments.
+## Featured work
 
-## Featured projects
+### [MODI / Modupath](https://github.com/mofeoluwa155/modupath-modi)
+A student learning platform and AI assistant project. Its repository is private, so this public portfolio describes the project at a high level without exposing its source code or internal configuration.
 
 ### [Chatty AI](https://github.com/mofeoluwa155/Chatty-AI)
-An AI assistant application built with Node.js and Express, with conversational AI, web and image search, document analysis, voice input, and Firebase-based accounts.
-
-**Technologies:** Node.js, Express, Groq, Firebase, JavaScript.
+A conversational AI application with web and image search, document analysis, voice input, and account-based conversation features.
 
 ### [StudySprint](https://github.com/mofeoluwa155/school-ai-dashboard)
-A lightweight study planner with revision tasks, subject categories, focus timers, quick notes, and light/dark themes.
-
-**Technologies:** HTML, CSS, JavaScript, browser local storage.
-
-### [Software Portfolio](https://github.com/mofeoluwa155/software-portfolio)
-The web portfolio project associated with this showcase.
-
-**Technologies:** Next.js.
+A browser-based study planner with revision tasks, focus timers, quick notes, and local data storage.
 
 ### [Advanced Family Life Simulator](https://github.com/mofeoluwa155/Advanced-Family-Life-Simulator)
-A public software experiment. Project documentation and feature details will be added as the repository is developed.
+A small interactive financial-life simulation built as a standalone HTML project.
 
-## More work
+## What is included in this website
 
-Some projects are still being developed in private repositories. Their source code and implementation details are intentionally not published here. Public project links will be added when those projects are ready to share.
+- Developer introduction and creator profile
+- Project sections for Modupath and MODI
+- A dedicated MODI project case study
+- Blog pages and article comments
+- Responsive layout and metadata for sharing
 
-## Development interests
+## Technology
 
-- AI-assisted applications and conversational interfaces
-- Full-stack web development
-- Student-focused software and productivity tools
-- Automation and practical digital services
-- Secure application design
+- Next.js and React
+- TypeScript
+- Tailwind CSS
+- Firebase / Firestore integration for the site's supported features
 
-## Contact
+## Run locally
 
-For project discussions, use GitHub Discussions or open an issue in the relevant public repository. Please do not include passwords, private keys, or other sensitive information in issues.
+Requires Node.js and npm.
+
+```bash
+npm ci
+npm run dev
+```
+
+Open the local address printed by Next.js.
+
+For a production build:
+
+```bash
+npm run build
+npm run start
+```
+
+## Identity
+
+The public creator name used in this portfolio is **Akintayo · Mo-Legend**. The site intentionally avoids publishing private contact details or school information.
 
 ---
 
-*Built and maintained by Mo-Legend.*
+Built by Akintayo, known as Mo-Legend.
