@@ -1,6 +1,4 @@
 
-import Image from "next/image";
-
 const capabilities = [
   {
     number: "01",
@@ -351,19 +349,7 @@ export default function Home() {
         id="about"
         className="px-6 py-24 lg:px-10 lg:py-28"
       >
-        <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div className="mx-auto w-full max-w-sm">
-            <div className="overflow-hidden rounded-3xl border border-white/10 bg-[#11151d] p-3">
-              <Image
-                src="/profile.png"
-                alt="Portrait of Akintayo (Mo-Legend)"
-                width={600}
-                height={750}
-                className="aspect-[4/5] w-full rounded-2xl object-cover"
-              />
-            </div>
-          </div>
-
+        <div className="mx-auto max-w-4xl">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-300">
               About the developer
